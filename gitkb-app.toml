@@ -1,7 +1,7 @@
 generation = 2
 
 [app]
-id = "weather"
+id = "gitkb-weather"
 publisher_id = "gitkb"
 name = "Weather Demo"
 description = "Shows a sunny forecast for the marketplace demo."
