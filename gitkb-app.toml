@@ -1,11 +1,11 @@
 generation = 2
 
 [app]
-id = "weather"
+id = "gitkb-weather"
 publisher_id = "gitkb"
 name = "Weather Demo"
 description = "Shows a sunny forecast for the marketplace demo."
-version = "0.1.0"
+version = "0.1.1"
 gitkb_min_version = "0.4.0"
 
 [guest]
